@@ -2,7 +2,7 @@
 
   <h1>LevelManager Script Documentation</h1>
 
-
+![](https://github.com/kandelucky/Adaptive-Level-Manager-wiki/blob/main/Images/levelManager.png)
 
 
   <h2>Overview</h2>
@@ -94,6 +94,14 @@
       <code>ClearUIText()</code> &amp; <code>HideStartGamePopup()</code>: Utility methods to clear UI texts and hide the start popup.
     </li>
   </ul>
-
+<h1>TODO List for LevelManager Script Improvements</h1>
+  
+  <ul>
+    <li><strong>Modularize Code:</strong> Separate UI updates, level unlocking logic, and notifications into dedicated classes or services.</li>
+    <li><strong>Refactor &amp; Clean Up:</strong> Extract common code into helper methods, use configurable parameters instead of magic numbers, and define constants for storage keys.</li>
+    <li><strong>Improve Error Handling:</strong> Utilize null-conditional operators and implement a consistent logging mechanism.</li>
+    <li><strong>Enhance Testability:</strong> Introduce unit tests for critical methods and consider dependency injection for components like Storage.</li>
+    <li><strong>Optimize &amp; Maintain:</strong> Streamline coroutines, ensure consistent naming conventions, and improve code readability with clear comments and method extraction.</li>
+  </ul>
 </body>
 </html>
