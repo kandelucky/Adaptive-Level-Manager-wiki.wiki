@@ -6,7 +6,7 @@
 
 ## Overview
 
-The **LevelData** `ScriptableObject` stores all configuration and progress data for a specific level. It supports both **default** and **custom** levels, allowing the **[[Level Manager]]** to apply **global settings** or override them with **custom parameters**.
+The **LevelData** `ScriptableObject` stores all configuration and progress data for a specific level. It supports both **default** and **custom** levels, allowing the **[[LevelManager.cs]]** to apply **global settings** or override them with **custom parameters**.
 
 ---
 
