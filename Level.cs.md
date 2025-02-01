@@ -9,7 +9,7 @@
 
 The **Level** script is a **MonoBehaviour** that **creates and manages a level object**. It gathers all **relevant information** about the level using [[LevelData]] which works together with [[AdaptiveLevelSettingsData]] if the level has custom settings.
 
-Each **Level instance** represents a **playable level** in the game. The **[[LevelManager]]** uses these instances to recognize and display available levels in the menu.
+Each **Level instance** represents a **playable level** in the game. The **[[LevelManager.cs]]** uses these instances to recognize and display available levels in the menu.
 
 ---
 
