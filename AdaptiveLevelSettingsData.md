@@ -12,7 +12,7 @@
 
 ## Unlock Criteria
 
-The **Unlock Criteria** setting determines the unlocking parameters for levels. The Level Manager can either apply the **global default settings** or override them with custom parameters for specific levels. The available options are:
+The **Unlock Criteria** ([[Enums]]) setting determines the unlocking parameters for levels. The Level Manager can either apply the **global default settings** or override them with custom parameters for specific levels. The available options are:
 
 - **Stars** – Unlocking is based on the minimum required star count.  
 - **Score** – Unlocking depends on reaching a minimum score threshold.  
