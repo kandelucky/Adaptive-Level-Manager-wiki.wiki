@@ -14,7 +14,9 @@ Each **Level instance** represents a **playable level** in the game. The **[[Lev
 ---
 
 ## Prefabs
-
+<p align="center">
+  <img src="https://github.com/kandelucky/Adaptive-Level-Manager-wiki/blob/main/Images/SceneLevel.jpg" alt="Level.cs Prefabs">
+</p>
 There are **two prefab versions** of this object:
 
 - **Map Demo Prefab** – Used in the **map-based demo scene**.  
