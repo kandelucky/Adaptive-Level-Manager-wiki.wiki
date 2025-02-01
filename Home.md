@@ -86,4 +86,3 @@ This flexibility enables you to test how **default or custom rules** affect leve
 
 ---
 
-🚀 **Start building advanced games faster and easier with Adaptive Level Manager!**
