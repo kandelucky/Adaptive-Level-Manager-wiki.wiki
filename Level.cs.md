@@ -1,4 +1,4 @@
-![](Images/level.png)
+![](https://github.com/kandelucky/Adaptive-Level-Manager-wiki/blob/main/Images/level.png)
 
 ---
 
