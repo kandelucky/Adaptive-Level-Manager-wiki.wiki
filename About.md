@@ -42,7 +42,3 @@ Describes how the system **saves and loads** persistent data such as **level sta
 <p align="center">
   <img src="https://github.com/kandelucky/Adaptive-Level-Manager-wiki/blob/main/Images/Cover-2.jpg" alt="SmoothLevelScroller">
 </p>
-
-<p align="center">
-  <img src="https://github.com/kandelucky/Adaptive-Level-Manager-wiki/blob/main/Images/Main%20Menu.jpg" alt="SmoothLevelScroller">
-</p>
