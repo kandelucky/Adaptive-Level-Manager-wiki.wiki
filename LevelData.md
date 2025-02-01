@@ -35,7 +35,7 @@ This flexibility makes **LevelData** the foundation for **highly customizable le
 ---
 
 ## Progress Data
-- `[ReadOnly]`**`status`** (`LevelStatus`) – The current status of the level (Locked, Unlocked, etc.).  
+- `[ReadOnly]`**`status`** (`LevelStatus`) ([[Enums]])– The current status of the level (Locked, Unlocked, etc.).  
 - `[ReadOnly]`**`starsCollected`** (`int`) – Number of stars collected in this level.  
 - `[ReadOnly]`**`highScore`** (`int`) – Highest score achieved in this level.  
 
