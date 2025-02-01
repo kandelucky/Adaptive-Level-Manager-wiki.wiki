@@ -1,4 +1,4 @@
-Below is a concise version of the **Level** script documentation:
+![](Images/level.png)
 
 ---
 
