@@ -39,4 +39,3 @@ The **SmoothLevelScroller** script provides **smooth scrolling** for a UI `Scrol
 
 The **SmoothLevelScroller** script improves **UI navigation** by smoothly centering levels within the viewport. It provides **seamless scrolling animations**, enhancing usability in **level selection menus**.  
 
-🚀 **Easily integrate this script for a smoother user experience!** 😃  
