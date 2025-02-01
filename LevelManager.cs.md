@@ -1,31 +1,9 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>LevelManager Script Documentation</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      line-height: 1.6;
-      margin: 20px;
-    }
-    h1, h2 {
-      color: #2c3e50;
-    }
-    ul {
-      list-style-type: disc;
-      margin-left: 20px;
-    }
-    code {
-      background: #ecf0f1;
-      padding: 2px 4px;
-      border-radius: 4px;
-    }
-  </style>
-</head>
-<body>
+
 
   <h1>LevelManager Script Documentation</h1>
+
+
+
 
   <h2>Overview</h2>
   <p>
