@@ -1,54 +1,68 @@
-![](https://github.com/kandelucky/Adaptive-Level-Manager-wiki/blob/main/Images/level.png)
 
----
+<h1 align="center">Level Script</h1>
 
-# Level Script Documentation (Short)
+<p align="center">
+  <img src="https://github.com/kandelucky/Adaptive-Level-Manager-wiki/blob/main/Images/level.png" alt="Level.cs Script">
+</p>
 
 ## Overview
 
-The **Level** script manages individual level UI elements and saved progress. It:
-- Loads level progress (status, stars, score) from storage.
-- Updates UI elements (name, thumbnail, stars, score).
-- Manages the level’s lock state.
+The **Level** script is a **MonoBehaviour** that **creates and manages a level object**. It gathers all **relevant information** about the level using [[LevelData]] which works together with [[AdaptiveLevelSettingsData]] if the level has custom settings.
 
-## Key Variables
-
-- **[[levelData]]**: Holds level info (display name, status, stars, score, thumbnail).
-- **UI Elements**:  
-  - `starUIIcons` (star images)  
-  - `levelThumbnailIcon` (thumbnail image)  
-  - `lockOverlayObject` (lock overlay)  
-  - `starsContainer` & `scoreContainer` (UI containers)  
-  - `levelNameText` & `levelScoreText` (text displays)
-
-## Unity Methods
-
-- **`Awake()`**:  
-  - Calls `LoadLevelProgress()` to load saved data.
-  - Hides star and score containers by default.
-
-## Public Methods
-
-- **`LoadLevel(AdaptiveLevelSettingsData levelManagerData)`**:  
-  Loads the level using the LevelLoader if it’s not locked.
-
-- **`SetUnlockState(bool isLocked)`**:  
-  Toggles the lock overlay and refreshes UI.
-
-- **`RefreshLevelUI()`**:  
-  Updates the level name, score, and thumbnail based on current data.
-
-- **`UpdateHighScore(int scoreThreshold)`**:  
-  Displays the high score (and threshold if provided).
-
-- **`UpdateStars(Sprite[] starSprites)`**:  
-  Updates star icons with the given sprites.
-
-## Private Methods
-
-- **`LoadLevelProgress()`**:  
-  Loads saved level status, stars, and high score from storage using keys derived from the level’s display name.
+Each **Level instance** represents a **playable level** in the game. The **[[LevelManager]]** uses these instances to recognize and display available levels in the menu.
 
 ---
 
-This short guide covers the essentials of the **Level** script for managing individual level displays and progress.
+## Prefabs
+
+There are **two prefab versions** of this object:
+
+- **Map Demo Prefab** – Used in the **map-based demo scene**.  
+- **List Demo Prefab** – Used in the **list-based demo scene**.  
+
+---
+
+## Key Variables
+
+- **`levelData`** – Reference to the **[[LevelData]] ScriptableObject**, which stores the level’s configuration and progress.
+
+### Level Images
+- **`Image[] starUIIcons`** – Array of star icons used to display collected stars.  
+- **`Image levelThumbnailIcon`** – Displays the level’s thumbnail image.  
+- **`GameObject lockOverlayObject`** – UI overlay indicating if the level is locked.  
+
+### Level UI Elements
+- **`GameObject starsContainer`** – Holds the star UI elements.  
+- **`GameObject scoreContainer`** – Holds the score UI element.  
+- **`TMP_Text levelNameText`** – Displays the level’s name.  
+- **`TMP_Text levelScoreText`** – Displays the level’s high score.  
+
+---
+
+## Public Methods
+
+### LoadLevel(AdaptiveLevelSettingsData levelManagerData)
+- Loads the level if it is unlocked.  
+- Applies level data and calls LevelLoader to load the scene.  
+
+### SetUnlockState(bool isLocked)
+- Updates the lock overlay and refreshes the UI.  
+
+### RefreshLevelUI()
+- Updates level name, high score, and thumbnail.  
+
+### UpdateHighScore(int scoreThreshold)
+- Updates the score display.  
+- Shows "currentScore / scoreThreshold" if applicable.  
+
+### UpdateStars(Sprite[] starSprites)
+- Updates star icons based on the provided sprites.  
+
+---
+
+## Private Methods
+
+### LoadLevelProgress()
+- Loads saved level progress (status, stars, high score).  
+- Retrieves data using the level’s display name as a key.  
+ 
