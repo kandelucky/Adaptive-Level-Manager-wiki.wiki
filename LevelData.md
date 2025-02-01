@@ -6,7 +6,11 @@
 
 ## Overview
 
-The **LevelData** `ScriptableObject` stores all configuration and progress data for a specific level. It supports both **default** and **custom** levels, allowing the **[[LevelManager.cs]]** to apply **global settings** or override them with **custom parameters**.
+The **LevelData** `ScriptableObject` is a core component of the [[Level.cs]] script. It defines the essential properties and behavior of the **current level**, determining how it functions within the game.
+
+Each level has its own **LevelData instance**, which stores its specific settings and configurations. You can expand **LevelData** by adding **custom variables** that match your game's mechanics—such as **health, enemies, currency, or any other unique attributes**.
+
+This flexibility makes **LevelData** the foundation for **highly customizable levels**, allowing you to tailor each level's mechanics to fit different gameplay requirements.
 
 ---
 
