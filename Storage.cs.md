@@ -1,10 +1,7 @@
-<h1 align="center">Storage Script</h1>
 
-<p align="center">
-  <img src="https://github.com/kandelucky/Adaptive-Level-Manager-wiki/blob/main/Images/Level_Script.png" alt="Level Script">
-</p>
 
-### **Storage Script Documentation**  
+
+<h1 align="center">Storage Script<br></h1>
 
 #### **Overview**  
 The **Storage** class provides a **simple and efficient way** to **save and load player data** using `PlayerPrefs`. It supports **integers, floats, booleans, strings, enums**, and includes utility methods for deleting or resetting stored data.  
