@@ -25,10 +25,10 @@ Describes the `ScriptableObject` that stores **each level’s configuration and 
 Covers **how levels are loaded**, how transitions between scenes work, and how the system applies **settings during level loading**.
   
 ###  **7. [[BaseLevelManager.cs]]** (Abstract Foundation)  
-Defines the **essential methods** for managing levels. This abstract class serves as a **blueprint** for any level manager implementation.
+Defines the **essential methods** for managing levels. This abstract class serves as a **blueprint** for any game implementation.
 
 ###  **8. [[SmoothLevelScroller.cs]]** (Level Map Navigation)  
-Explains the **smooth scrolling functionality** for **level maps**, detailing how the scroll view is **animated to center on specific levels**.    
+Explains the **smooth scrolling functionality** for **level maps**.    
 
 ###  **9. [[DemoGameManager.cs]]** (Example Implementation)  
 A **concrete example** of a **level manager**, demonstrating **level initialization, gameplay logic, progress tracking, and UI updates** in a demo environment.  
@@ -37,7 +37,7 @@ A **concrete example** of a **level manager**, demonstrating **level initializat
 Documents the **enumerations** (`LevelStatus`, `UnlockCriteria`, etc.) used throughout the system, providing **clear definitions** of each value.  
 
 ###  **11. [[Storage.cs]]** (Persistent Data Management)  
-Describes how the system **saves and loads** persistent data such as **level status, stars, and high scores**.  
+Describes how the system **saves and loads** persistent data such as **level status, stars, high scores and status**.  
 
 <p align="center">
   <img src="https://github.com/kandelucky/Adaptive-Level-Manager-wiki/blob/main/Images/Cover-2.jpg" alt="SmoothLevelScroller">
