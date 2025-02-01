@@ -13,7 +13,7 @@ The **Level** script manages individual level UI elements and saved progress. It
 
 ## Key Variables
 
-- **`levelData`**: Holds level info (display name, status, stars, score, thumbnail).
+- **[[levelData]]**: Holds level info (display name, status, stars, score, thumbnail).
 - **UI Elements**:  
   - `starUIIcons` (star images)  
   - `levelThumbnailIcon` (thumbnail image)  
