@@ -47,7 +47,7 @@ If the **Unlock Criteria** is set to `None` and either the **minimum stars** or 
 
 ## Usage with Custom Levels
 
-This `ScriptableObject` is also used for **custom levels**. The **Level Manager** applies the **default parameters** from `AdaptiveLevelSettingsData` unless a specific level defines **custom parameters** that override these settings.
+This `ScriptableObject` is also used for **custom levels** in **[[LevelData]]** `ScriptableObject`. The **Level Manager** applies the **default parameters** from `AdaptiveLevelSettingsData` unless a specific level defines **custom parameters** that override these settings.
 
 This flexible approach allows a mix of **default and custom configurations**, ensuring **fine-grained control** over level progression.
 
