@@ -14,8 +14,8 @@ The **LevelManager** script controls level progression by managing **unlock crit
 
 - **`collectedPoints (int)`** – Tracks player progress (stars or score).  
 - **`collectOnlyFromDefaultLevels (bool)`** – Limits progress tracking to **default levels**.  
-- **`levelsSettings ([[AdaptiveLevelSettingsData]])`** – Stores **global unlock settings** (stars, score, time limits).  
-- **`levels ([[Level.cs]])`** – Array of levels in the scene.  
+- **`levelsSettings` ([[AdaptiveLevelSettingsData]])** – Stores **global unlock settings** (stars, score, time limits).  
+- **`levels` ([[Level.cs]])** – Array of levels in the scene.  
 - **`infoText & collectedPointsText (TMP_Text)`** – UI elements for notifications and progress tracking.  
 - **`emptyStarSprite, greyStarSprite, goldStarSprite (Sprite)`** – Visual star indicators.  
 - **`isLevelMap (bool), levelMapScroller ([[SmoothLevelScroller.cs]]), startGamePop (Transform)`** – Level map management elements.  
