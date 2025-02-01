@@ -10,10 +10,6 @@
 
 **AdaptiveLevelSettingsData** is a `ScriptableObject` that defines global (default) configuration settings for your level system. It is also used for custom levels, allowing the **[[LevelManager.cs]]** to either apply the global default parameters or override them with custom parameters for specific levels.
 
-## Current Level Data [[LevelData]]
-
-This section holds a reference to the current level’s data, which remains **hidden in the Unity Inspector**.
-
 ## Unlock Criteria
 
 The **Unlock Criteria** setting determines the unlocking parameters for levels. The Level Manager can either apply the **global default settings** or override them with custom parameters for specific levels. The available options are:
