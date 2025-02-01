@@ -1,4 +1,4 @@
-<h1 align="center">LevelLoader Script Documentation</h1>
+<h1 align="center">LevelLoader</h1>
 
 <p align="center">
   <img src="https://github.com/kandelucky/Adaptive-Level-Manager-wiki/blob/main/Images/loader.jpg" alt="LevelLoader Script">
