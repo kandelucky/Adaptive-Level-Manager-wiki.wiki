@@ -78,7 +78,7 @@ This flexibility enables you to test how **default or custom rules** affect leve
 
 ## ❤️ A Note from the Developer
 
-This **Level Manager** was made with love by someone who enjoys coding and creating for **Unity**.
+**Adaptive Level Manager** was made with love by someone who enjoys coding and creating for **Unity**.
 
 💡 **I am open to any feedback or suggestions** you may have and would greatly appreciate your input to make it even better!  
 
