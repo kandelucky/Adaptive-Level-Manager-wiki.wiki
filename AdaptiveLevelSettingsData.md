@@ -3,9 +3,11 @@
 <br>
 <br>
 <p align="center">
-  <img src="https://github.com/kandelucky/Adaptive-Level-Manager-wiki/blob/main/Images/AdaptiveLevelSettingsData.png" alt="Adaptive Level Settings Data">
-</p>
+  <img src="https://github.com/kandelucky/Adaptive-Level-Manager-wiki/blob/main/Images/AdaptiveLevelSettingsData.png" alt="Adaptive Level Settings Data"><br>
 <br>
+</p>
+
+
 **AdaptiveLevelSettingsData** is a `ScriptableObject` that defines global (default) configuration settings for your level system. It is also used for custom levels, allowing the **[[LevelManager.cs]]** to either apply the global default parameters or override them with custom parameters for specific levels.
 
 ## Current Level Data
