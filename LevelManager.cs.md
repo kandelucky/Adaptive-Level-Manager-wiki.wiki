@@ -4,70 +4,80 @@
   <img src="https://github.com/kandelucky/Adaptive-Level-Manager-wiki/blob/main/Images/levelManager.png" alt="LevelManager">
 </p>
 
+# LevelManager Documentation
+
 ## Overview
+The `LevelManager` script handles dynamic level unlocking, progress tracking, UI management, and level map navigation. It supports both star-based and score-based progression systems.
 
-The **LevelManager** script controls level progression by managing **unlock criteria, level loading, UI updates, and level map scrolling**. It determines level unlock states based on **stars or score** and notifies players when new levels become available.
+## Key Features
+- **Adaptive Unlocking**: Levels unlock based on player performance (stars/score).
+- **Customizable Settings**: Per-level configuration overrides or uses global settings.
+- **Progress Tracking**: Collect stars/points across levels.
+- **Interactive UI**: Level start popups, status messages, and progress display.
+- **Scrollable Level Maps**: Smooth auto-centering on unlocked levels.
 
----
+## Setup
+1. **Required Components**:
+   - Assign `AdaptiveLevelSettingsData` asset to `Default Level Settings`
+   - Populate `Level Objects` array with scene Level objects
+   - Configure UI elements:
+     - Level Start Popup (Canvas element)
+     - TMP_Text components for status messages
+   - (Optional) Assign `SmoothLevelScroller` for level maps
 
-## Key Variables
+2. **Level Configuration**:
+   ```csharp
+   [SerializeField] private Level[] levelObjects; // Assign in Inspector
+   ```
 
-- **`collectedPoints (int)`** – Tracks player progress (stars or score).  
-- **`collectOnlyFromDefaultLevels (bool)`** – Limits progress tracking to **default levels**.  
-- **`levelsSettings` ([[AdaptiveLevelSettingsData]])** – Stores **global unlock settings** (stars, score, time limits).  
-- **`levels` ([[Level.cs]])** – Array of levels in the scene.  
-- **`infoText & collectedPointsText (TMP_Text)`** – UI elements for notifications and progress tracking.  
-- **`emptyStarSprite, greyStarSprite, goldStarSprite (Sprite)`** – Visual star indicators.  
-- **`isLevelMap (bool), levelMapScroller` ([[SmoothLevelScroller.cs]]), `startGamePop (Transform)`** – Level map management elements.  
+## Usage
+### Level Unlocking
+Levels unlock when players meet criteria from previous levels:
+- **Global Criteria**: Set in `Default Level Settings`
+- **Per-Level Overrides**: Enable in individual Level objects
 
----
+**Unlock Types**:
+- `Stars`: Collect required stars from prior levels
+- `Score`: Achieve minimum score thresholds
+- `None`: Always unlocked (first level default)
 
-## Unity Methods
+### UI Elements
+- **Start Level Popup**: 
+  - Appears after clicking unlocked level
+  - Auto-centers level in map view if needed
+  - Configurable delay (`levelStartPopupDelay`)
+  
+- **Progress Tracking**:
+  - Displays total collected stars/score
+  - Updates automatically (`pointsTrackerText`)
 
-- **`Start()`** – Clears UI, hides the start popup, and initializes level unlock states via `InitializeLevels()`.  
+### Level Map Scrolling
+Enable `Is Level Map` and assign `SmoothLevelScroller` for:
+- Automatic centering on new unlocks
+- Manual scroll navigation
+- Remembering last viewed position
 
----
+### Common Actions
+```csharp
+public void DisplayLevelStartPopup(int levelIndex) // Displays a popup window that allows the player to either start the game for the selected level
+public void LoadCurrentLevel(); // Starts selected level
+public void CloseLevelStartPopup(); // Closes confirmation dialog
+public void ResetAllProgress(); // clear all saved data
+```
 
-## Public Methods
+## Important Notes
+- **Dependencies**:
+  - Requires `Level` class implementation
+  - Uses `Storage` class for save/load operations
+  - Needs TextMeshPro (TMP) components
 
-- **`InitializeLevels()`** – Sets up level unlock states, updates the progress tracker, and initializes the level map scroller.  
-- **`LoadLevel(int levelIndex)`** – Loads a level if unlocked; otherwise, notifies the player.  
-- **`LoadLevelFromPop()`** – Loads the last active level (for pop-up confirmations).  
-- **`CloseGameStartPop()`** – Hides the start game popup.  
-- **`ClearAllData()`** – Resets all level progress and reloads the scene.  
+- **Troubleshooting**:
+  - "Levels array is null" -> Assign Level objects in Inspector
+  - "Invalid level index" -> Check array bounds
+  - Missing UI elements -> Assign all TMP_Text references
 
----
-
-## Private Methods
-
-### Unlocking & Progress Tracking
-
-- **`SetLevelUnlockState(int levelIndex)`** – Determines if a level is unlocked.  
-- **`DetermineUnlockState(int levelIndex)`** – Checks unlock conditions (stars, score, or none).  
-- **`FindValidPreviousLevelData(int levelIndex)`** – Finds previous levels for unlock comparison.  
-- **`HandleUnlockedLevel(...)`** – Processes logic when a level becomes unlocked.  
-- **`HandleNewLevelUnlock(...)`** – Triggers level unlock notifications.  
-- **`UpdateCollectedPoints(int pointsToAdd)`** – Updates global collected points.  
-
-### UI Updates
-
-- **`UpdateLevelCriteria(Level, LevelData)`** – Updates UI (stars, score) based on unlock conditions.  
-- **`UpdateStars(Level, LevelData)`** – Retrieves and sets star sprites.  
-- **`UpdateScore(Level, LevelData)`** – Updates the high score display.  
-- **`UpdateTrackerText()`** – Updates UI progress tracking.  
-
-### Notifications & Map Management
-
-- **`NotifyNewLevelUnlocked(string levelName)`** – Displays unlock notifications.  
-- **`NotifyLevelLocked(string levelName)`** – Notifies when a locked level is selected.  
-- **`CenterLevelMap(int levelIndex)`** – Centers the map on the selected level.  
-- **`InitializeLevelMapScroller()`** – Sets up initial level map positioning.  
-
-### Utility Methods
-
-- **`ClearUIText()`** – Clears UI text elements.  
-- **`HideStartGamePopup()`** – Hides the start game popup.  
-
----
-
-🚀 **The LevelManager script is central to level progression, ensuring smooth gameplay flow and UI updates. This documentation serves as a reference for developers working with the Adaptive Level Manager.**
+## Customization
+- **Star Sprites**: Replace `emptyStarSprite`, `greyStarSprite`, `goldStarSprite`
+- **Progress Calculation**:
+  - Toggle `Collect Only From Default Levels` to include/exclude custom-configured levels
+  - Modify `AdaptiveLevelSettingsData` for global rules
