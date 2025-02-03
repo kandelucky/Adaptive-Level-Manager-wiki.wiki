@@ -31,15 +31,19 @@ This section defines the **maximum number of mistakes** a player can make and th
 
 ## Important Notes
 
-If the **Unlock Criteria** is set to `None` and either the **minimum stars** or **score requirement** is set to `0`, the level will be **unlocked from the start**. However, these settings affect gameplay differently:
+- If the **Default Unlock Criteria** is set to `None`, **OR**
+- If the **Default Unlock Criteria** is set to `Stars/Score` and the **minimum stars or score requirement is set to `0`**:
 
-1. **Setting minimum stars or score to `0`**  
-   - The level is unlocked initially.  
-   - The system **still tracks collected stars or scores** to monitor player progress.
+  - ✅ The level is **unlocked from the start**.
+  - ✅ The system **still tracks collected stars or scores** to monitor player progress.
+  - ✅ **All levels** have the game-end status set to **`Done`**.
 
-2. **Setting Unlock Criteria to `None`**  
-   - The **manager ignores** any collected stars or scores.  
-   - These values **have no effect** on level unlocking once the game starts.
+- If you have **Custom Levels** with valid unlock criteria *(e.g., stars with a minimum requirement)*, they are **also unlocked from the start**,  
+    but they can have **multiple possible statuses** *(e.g., `Lose`, `Done`, `Win`)*.
+
+⚠️ **Warning:**  
+To ensure the game can properly **end**, you must **set a win value** (e.g., **`scoreToWin = 100`**) for the **score or stars requirement**.  
+If no value is defined, the game may continue indefinitely without reaching a completion state.
 
 ## Usage with Custom Levels
 
