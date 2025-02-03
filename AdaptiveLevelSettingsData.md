@@ -29,6 +29,24 @@ This section defines the **maximum number of mistakes** a player can make and th
 - **Stars** – Determines the number of stars required to complete and win a level.  
 - **Score** – Specifies the score thresholds required to unlock the next level and win the current level.
 
+---
+
+## Usage with Custom Levels
+
+This `ScriptableObject` is also used for **custom levels** in **[[LevelData]]** `ScriptableObject`.  
+
+### 🔹 **How It Works**
+- The **Level Manager** applies the **default parameters** from `AdaptiveLevelSettingsData`.  
+- If a specific level defines **custom parameters**, these settings **override** the defaults.  
+
+### 🎯 **Why This Matters**
+This approach allows you to:
+ - Use **Default settings ** for general level management.  
+ - Apply  **Custom configurations** for more control over progression. 
+ - Combine both for a flexible and balanced system.
+
+---
+
 ## Important Notes
 
 - If the **Default Unlock Criteria** is set to `None`, **OR**
@@ -44,12 +62,6 @@ This section defines the **maximum number of mistakes** a player can make and th
 ⚠️ **Warning:**  
 To ensure the game can properly **end**, you must **set a win value** (e.g., **`scoreToWin = 100`**) for the **score or stars requirement**.  
 If no value is defined, the game may continue indefinitely without reaching a completion state.
-
-## Usage with Custom Levels
-
-This `ScriptableObject` is also used for **custom levels** in **[[LevelData]]** `ScriptableObject`. The **Level Manager** applies the **default parameters** from `AdaptiveLevelSettingsData` unless a specific level defines **custom parameters** that override these settings.
-
-This flexible approach allows a mix of **default and custom configurations**, ensuring **fine-grained control** over level progression.
 
 ---
 
