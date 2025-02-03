@@ -89,4 +89,3 @@ This flexibility enables you to test how **default or custom rules** affect leve
 
 - **Modularize Code** – Separate UI updates, unlocking logic, and notifications.  
 - **Refactor & Clean Up** – Use helper methods, constants, and remove magic numbers.  
-- **Improve Error Handling** – Implement a structured logging system. 
