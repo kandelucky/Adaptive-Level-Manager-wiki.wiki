@@ -36,6 +36,9 @@
 </p>
 
 Adaptive Level Manager includes **ready-made demo versions**, such as level lists and a **scrollable level map**, which can be customized to fit your needs. These demos also include game scenes that demonstrate how the system works in practice. This ensures a **quick start** for your project and helps elevate your game.
+### 🔹 **Demo 0: Minimal Configuration**
+- A simplified version with minimal setup.  
+- Includes LevelManager, 3 levels, and essential data files and scenes.
 
 ### 🔹 **Demo 1: Shared Scene for All Levels**
 - A single scene (Menu + one shared game scene for all levels).  
