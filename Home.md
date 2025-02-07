@@ -16,13 +16,16 @@
 ## ⭐ Key Features of Adaptive Level Manager:
 
 - **Flexible level unlock system** – Unlock levels based on stars, scores, or no criteria at all.  
+- **Preconfigured Level Objects** – Uses ready-made (Prefab-based) level objects that can be easily customized.  
 - **Customizable level-specific settings** – Customize individual levels by overriding the default parameters.  
 - **Extendable parameters** – Add unique data points specific to each level.  
 - **Player progress control** – Manage stars, scores, mistakes, and time limits.  
 - **Multiple level statuses** – Locked, Unlocked, Win, Lose, Done.  
+- **Customizable UI elements** – Supports dynamic UI updates, including level buttons, score/star progress, and interactive pop-up windows. Also includes a configurable animated level selection map.  
 - **Notifications** – Get notified when a new level is unlocked or locked.  
+- **Troubleshooting Enhancements** – Logs warnings and errors for missing configurations, incorrect indices, and unassigned UI elements, ensuring clear debugging feedback.  
 - **ScriptableObject architecture** – Simplifies data initialization and sharing across scenes.  
-- **Clearly commented code** – The code is written with clear documentation.  
+- **Well-documented code** – Code is structured with informative comments for better readability.  
 
 ---
 
@@ -44,6 +47,7 @@ Adaptive Level Manager includes **ready-made demo versions**, such as level list
 
 ### 🎮 **Demo Game Scene**
 Both demo projects include a **demo game scene**, where you can see all the core functionalities of the **Level Manager** in action. This allows you to test unlocking mechanisms, scoring systems, mistakes handling, and other essential features in real-time.
+
 
 ---
 
@@ -84,8 +88,3 @@ This flexibility enables you to test how **default or custom rules** affect leve
 
 📩 Feel free to contact me at **kandelucky.dev@gmail.com**.
 
----
-## TODO: Future Improvements
-
-- **Modularize Code** – Separate UI updates, unlocking logic, and notifications.  
-- **Refactor & Clean Up** – Use helper methods, constants, and remove magic numbers.  
