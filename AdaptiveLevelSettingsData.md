@@ -41,7 +41,7 @@ This `ScriptableObject` is also used for **custom levels** in **[[LevelData]]** 
 
 ### 🎯 **Why This Matters**
 This approach allows you to:
- - Use **Default settings ** for general level management.  
+ - Use **Default settings** for general level management.  
  - Apply  **Custom configurations** for more control over progression. 
  - Combine both for a flexible and balanced system.
 
