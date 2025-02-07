@@ -42,11 +42,15 @@ Levels unlock when players meet criteria from previous levels:
 - `None`: Always unlocked (first level default)
 
 ### UI Elements
-- **Start Level Popup**: 
-  - Appears after clicking unlocked level
-  - Auto-centers level in map view if needed
-  - Configurable delay (`levelStartPopupDelay`)
-  
+
+**Start Level Popup:**
+
+- Appears when an unlocked level is clicked.
+- Centers the level on the map if needed.
+- Delays by `levelStartPopupDelay` (configurable).
+- If `useLevelStartPopup` is enabled, a confirmation popup appears before starting the level.
+- If disabled, the level loads immediately without a popup.
+
 - **Progress Tracking**:
   - Displays total collected stars/score
   - Updates automatically (`pointsTrackerText`)
@@ -59,10 +63,21 @@ Enable `Is Level Map` and assign `SmoothLevelScroller` for:
 
 ### Common Actions
 ```csharp
-public void DisplayLevelStartPopup(int levelIndex) // Displays a popup window that allows the player to either start the game for the selected level
-public void LoadCurrentLevel(); // Starts selected level
-public void CloseLevelStartPopup(); // Closes confirmation dialog
-public void ResetAllProgress(); // clear all saved data
+public void InitiateLevelStart(int levelIndex) 
+// Verifies unlock conditions and either displays a popup or starts the level.
+
+public void LoadCurrentLevel()
+// Starts the level currently displayed in the level popup.
+
+public void CloseLevelStartPopup()
+// Closes the start popup if enabled.
+
+public void ResetAllProgress()
+// Clears all saved player data and reloads the scene.
+
+public void InitializeLevelSystem()
+// Initializes levels, applies unlock conditions, and updates progress tracking.
+
 ```
 
 ## Important Notes
