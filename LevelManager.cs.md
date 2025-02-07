@@ -86,10 +86,11 @@ public void InitializeLevelSystem()
   - Uses `Storage` class for save/load operations
   - Needs TextMeshPro (TMP) components
 
-- **Troubleshooting**:
-  - "Levels array is null" -> Assign Level objects in Inspector
-  - "Invalid level index" -> Check array bounds
-  - Missing UI elements -> Assign all TMP_Text references
+- **Troubleshooting Enhancements**: 
+  - The **LevelManager** script is designed to handle all potential issues by logging warnings and error messages. It detects missing configurations, incorrect level indices, and unassigned UI elements, ensuring clear debugging feedback.
+
+- **Minimal Setup Required**:
+  - **LevelManager** can function with minimal setup. Even if most fields are left empty, it will still work as long as `AdaptiveLevelSettingsData` is assigned and level settings are properly configured. Simply populate the Level Objects array with the level objects from the scene.
 
 ## Customization
 - **Star Sprites**: Replace `emptyStarSprite`, `greyStarSprite`, `goldStarSprite`
