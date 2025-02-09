@@ -1,6 +1,14 @@
 ### **Adaptive Level Manager Documentation**  
 
-Welcome to the **Adaptive Level Manager** documentation. This guide is organized by priority, starting with the **core configuration and foundational scripts**, followed by **level management**, and ending with **utility components**.  
+
+<p align="center">
+  <img src="https://github.com/kandelucky/Adaptive-Level-Manager-wiki/blob/main/Images/Cover-2.jpg" alt="SmoothLevelScroller">
+</p>
+
+
+##
+
+Welcome to the **Adaptive Level Manager** documentation. This guide is organized by priority, starting with the **core configuration and foundational scripts**, followed by **level management**, and ending with **utility components**.
 
 ---
 
@@ -39,6 +47,6 @@ Documents the **enumerations** (`LevelStatus`, `UnlockCriteria`, etc.) used thro
 ###  **11. [[Storage.cs]]** (Persistent Data Management)  
 Describes how the system **saves and loads** persistent data such as **level status, stars, high scores and status**.  
 
-<p align="center">
-  <img src="https://github.com/kandelucky/Adaptive-Level-Manager-wiki/blob/main/Images/Cover-2.jpg" alt="SmoothLevelScroller">
-</p>
+###  **12. [[Tutorial For Minimal Version]]** (Step-by-Step Guide)
+
+Provides a detailed tutorial for setting up the **minimal working version** of the **Level Manager**, including required scripts, configuration steps, and scene setup.  Explains how the system actually works.
