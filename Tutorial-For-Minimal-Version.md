@@ -88,7 +88,7 @@ To set up the Level Manager, you only need five scripts:
 
 By following these steps, your **Level Manager** will be functional with minimal configuration. Players can select a level and transition between scenes. Additional features such as **stars, scores, level unlocking, and notifications** can be added later.
 
-For fully functional setups with example games, check **Demo1** and **Demo2** in the **Demo** folder.
+For fully functional setups, check **Demo1** and **Demo2** with **example games**in the **Demo** folder.
 
 **Important:**
 The Level Manager may show **LogWarnings** if required settings are missing. These logs help users ensure all necessary configurations are set up correctly and do not impact basic functionality.
