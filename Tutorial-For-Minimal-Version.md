@@ -55,7 +55,7 @@ To set up the Level Manager, you only need five scripts:
 ## Configuring LevelManager Events
 
 1. Add an **OnClick()** event to each level button.
-2. Link the **LevelManager** object to the **InitiateLevelStart(int levelIndex)** method.
+2. Link the **[[LevelManager.cs]]** object to the **InitiateLevelStart(int levelIndex)** method.
 3. Specify the appropriate level index as a parameter.
 
 ## Creating AdaptiveLevelSettingsData File
