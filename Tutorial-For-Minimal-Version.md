@@ -72,6 +72,12 @@ To set up the Level Manager, you only need five scripts:
    - **[[AdaptiveLevelSettingsData]]** file
 2. Leave other fields empty.
 
+<div align="center">
+    <a href="https://github.com/kandelucky/Adaptive-Level-Manager-wiki/blob/main/Images/tutorial%202.png">
+        <img src="https://github.com/kandelucky/Adaptive-Level-Manager-wiki/blob/main/Images/tutorial%202.png" width="600">
+    </a>
+</div>
+
 ## Adding a Back Button in the Game Scene
 
 1. In the **GameFor** scene, add a button for returning to the **Menu** scene.
