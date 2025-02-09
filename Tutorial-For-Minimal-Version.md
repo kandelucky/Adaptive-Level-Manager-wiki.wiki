@@ -41,6 +41,12 @@ To set up the Level Manager, you only need five scripts:
 2. Attach the **[[Level.cs]]** script to these buttons to designate them as **Level Objects**.
 3. Assign appropriate names to the buttons.
 
+## Configuring LevelManager Events
+
+1. Add an **OnClick()** event to each level button.
+2. Link the **[[LevelManager.cs]]** object to the **InitiateLevelStart(int levelIndex)** method.
+3. Specify the appropriate level index as a parameter.
+
 ## Creating LevelData Files
 
 1. **LevelData** is a **ScriptableObject** storing level-specific information.
@@ -48,15 +54,9 @@ To set up the Level Manager, you only need five scripts:
 3. Set the **Scene Name** field to determine the target scene for each level ("Game").
 4. Optionally, create unique scenes for different levels.
 
-## Assigning LevelData to Buttons
+## Assigning LevelData to Level Objects (Buttons)
 
 1. Assign the corresponding **LevelData** file to each **Level Object**.
-
-## Configuring LevelManager Events
-
-1. Add an **OnClick()** event to each level button.
-2. Link the **[[LevelManager.cs]]** object to the **InitiateLevelStart(int levelIndex)** method.
-3. Specify the appropriate level index as a parameter.
 
 ## Creating AdaptiveLevelSettingsData File
 
