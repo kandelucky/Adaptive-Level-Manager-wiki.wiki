@@ -8,12 +8,6 @@ This guide provides step-by-step instructions for setting up the **Adaptive Leve
 2. Ensure all necessary files are included. If you want to see how the demo versions work, make sure all files are selected. If not, having only the Prefabs and Scripts folders will be sufficient.
 3. Install **TextMeshPro (TMP)** and add all demo scenes to **Build Settings** (File > Build Settings > Scenes In Build). (Required for demo projects).
 
-<div align="center">
-    <a href="https://github.com/kandelucky/Adaptive-Level-Manager-wiki/blob/main/Images/tutorial%201.png">
-        <img src="https://github.com/kandelucky/Adaptive-Level-Manager-wiki/blob/main/Images/tutorial%201.png" width="600">
-    </a>
-</div>
-
 ### Required Scripts
 
 To set up the Level Manager, you only need five scripts:
@@ -28,6 +22,7 @@ To set up the Level Manager, you only need five scripts:
 
 1. Create two scenes: **Menu** and **Game**.
 2. Open **Build Settings** and add both scenes.
+
 
 ## Adding LevelManager and LevelLoader
 
@@ -46,6 +41,12 @@ To set up the Level Manager, you only need five scripts:
 1. Add an **OnClick()** event to each level button.
 2. Link the **[[LevelManager.cs]]** object to the **InitiateLevelStart(int levelIndex)** method.
 3. Specify the appropriate level index as a parameter.
+
+<div align="center">
+    <a href="https://github.com/kandelucky/Adaptive-Level-Manager-wiki/blob/main/Images/tutorial%201.png">
+        <img src="https://github.com/kandelucky/Adaptive-Level-Manager-wiki/blob/main/Images/tutorial%201.png" width="600">
+    </a>
+</div>
 
 ## Creating LevelData Files
 
@@ -88,7 +89,9 @@ To set up the Level Manager, you only need five scripts:
 
 By following these steps, your **Level Manager** will be functional with minimal configuration. Players can select a level and transition between scenes. Additional features such as **stars, scores, level unlocking, and notifications** can be added later.
 
-For fully functional setups, check **Demo1** and **Demo2** with **example games**in the **Demo** folder.
+## Demos
+For fully functional setups, check **Demo1** and **Demo2** with **example games** in the **Demo** folder.
+##
 
 **Important:**
 The Level Manager may show **LogWarnings** if required settings are missing. These logs help users ensure all necessary configurations are set up correctly and do not impact basic functionality.
