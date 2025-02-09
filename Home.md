@@ -8,11 +8,6 @@
 
 **Adaptive Level Manager** allows you to easily manage the level system in your Unity project. This system lets you define when, where, and how levels are unlocked or locked, what criteria players must meet, and how their progress is evaluated. You can also add unique parameters to extend level data with custom settings.
 
-### 🎥 Video Tutorial:
-[**Soon...**](https://github.com/kandelucky/Adaptive-Level-Manager-wiki/wiki/Home)
-
----
-
 ## ⭐ Key Features of Adaptive Level Manager:
 
 - **Flexible level unlock system** – Unlock levels based on stars, scores, or no criteria at all.  
@@ -36,7 +31,7 @@
 </p>
 
 Adaptive Level Manager includes **ready-made demo versions**, such as level lists and a **scrollable level map**, which can be customized to fit your needs. These demos also include game scenes that demonstrate how the system works in practice. This ensures a **quick start** for your project and helps elevate your game.
-### 🔹 **NEW! - Demo 0: Minimal Configuration**
+### 🔹 **Demo 0: [[Tutorial For Minimal Version]]**
 - A simplified version with minimal setup.  
 - Includes [[LevelManager.cs]], [[LevelLoader.cs]],  3 levels ([[Level.cs]]), essential data files ([[LevelData]], [[AdaptiveLevelSettingsData]]) and scenes.
 - Ideal for understanding how system work and for building a custom scene from scratch.
