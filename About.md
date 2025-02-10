@@ -5,14 +5,9 @@
   <img src="https://github.com/kandelucky/Adaptive-Level-Manager-wiki/blob/main/Images/Cover-2.jpg" alt="SmoothLevelScroller">
 </p>
 
-
-##
-
-Welcome to the **Adaptive Level Manager** documentation. This guide is organized by priority, starting with the **core configuration and foundational scripts**, followed by **level management**, and ending with **utility components**.
-
 ---
 
-## **Documentation Structure & Priorities**  
+## **Documentation Structure**  
 
 ###  **1. [[Home]]**  
 The main landing page where you can get an **overview of the system** and navigate to the other sections.  
